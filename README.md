@@ -26,3 +26,8 @@ Install only one VR edition at a time.
 
 The source files and runtime assets for each version 1.0 build are in [source/buckshotvr](source/buckshotvr) and [source/tachyonvr](source/tachyonvr). The game itself is not included.
 
+
+## Combined bundle
+
+[Download both editions with the current personal hand calibration](Buckshot-VR-1.0-with-vr_hands.zip). Choose one edition folder from the archive and copy r_hands.cfg beside the game executable.
+
