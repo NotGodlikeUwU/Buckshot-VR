@@ -1,0 +1,3 @@
+Hand model: "The Dealer" hand from Hand2.blend, supplied by the mod's creator (its mesh, texture "The Dealer Texture.png" and 16-bone rig).
+Author and license: to be filled in from the model's source before publishing.
+Changed for the mod: exported to glTF, fingertip end bones and a closed-fist pose added (tools/export_dealer_hand.py); otherwise unchanged.

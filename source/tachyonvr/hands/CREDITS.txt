@@ -1,0 +1,6 @@
+Hand model: "The Dealer" hand from Hand2.blend, supplied by the mod's creator (its mesh, texture "The Dealer Texture.png" and 16-bone rig).
+Author and license: to be filled in from the model's source before publishing.
+Changed for the mod: exported to glTF, fingertip end bones and a closed-fist pose added (tools/export_dealer_hand.py); otherwise unchanged.
+
+Tachyon's Laboratory hand: Manhattan Cafe's glove from HandCafe.blend (Umamusume/Hand), its own skin texture (tex_bdy1025_00_diff.png) and 38-bone right-hand Daz rig, used instead of the Dealer hand while Tachyon's Laboratory is loaded.
+Exported to cafe_hand.glb with fingertip end bones and a ClosedHand fist pose by tools/export_cafe_hand.py; otherwise unchanged.
