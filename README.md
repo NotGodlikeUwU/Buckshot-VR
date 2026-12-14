@@ -1,9 +1,13 @@
 # Buckshot VR
 
-OpenXR motion controls for Buckshot Roulette on PC. This repository contains two version 1.0 builds:
+**Buckshot VR** brings *Buckshot Roulette* into virtual reality with stereoscopic rendering, full six-degrees-of-freedom (6DoF) head tracking, and motion controller support. Lean in to get a closer look at the table, look around the room, and use items with physical gestures.
 
-- **BuckshotVR** for the original game.
-- **TachyonVR** for Tachyon's Laboratory.
+## Features
+
+- **Stereoscopic VR with full 6DoF tracking** — Look around naturally, lean in, and shift your viewpoint as you move.
+- **Motion controls** — Use VR controllers to interact with the game.
+- **Gesture-based item use** — Perform physical gestures to activate items during a round.
+- **Tachyon’s Laboratory compatibility** — Play with the Tachyon’s Laboratory mod enabled in VR.
 
 ## Downloads
 
